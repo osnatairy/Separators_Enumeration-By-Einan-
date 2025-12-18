@@ -1,0 +1,23 @@
+{
+  "RUN_NUMBER": 100,
+  "USE_PACE_FILE": 0,
+  "RAND_ST": [],
+  "EDGE_PROB": 0.4,
+  "WEIGHTED": 0,
+  "NUM_NODES": 10,
+  "K": 10,
+  "NUM_EDGES": -1,
+  "FULL_COVERAGE": 0,
+  "USE_RANDOM_EDGES": 1,
+  "MAX_ITERATIONS": 100,
+  "VISUALIZE": 0,
+  "FIRST_RUNTIME": 3600,
+  "LIMIT_RUNTIME": 3,
+  "ALGORITHM": "SmallMinimalSeps",
+  "SKIP1": 1,
+  "SKIP2": 1,
+  "SKIP3": 0,
+  "MINIMAL_ONLY": 0,
+  "DO_CHECK_FOR_BAD_SEPS": 0,
+  "RESULT_FILENAME": "results\\run_results\\run100\\result_K_10.json"
+}

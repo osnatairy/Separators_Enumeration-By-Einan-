@@ -1,0 +1,13 @@
+{
+  "__comment1": "LOCAL_RESULTS_PATH For pace files use C:\\Users\\Einan\\Dropbox\\PC\\Documents\\Study\\Thesis\\Result_files\\",
+  "__comment2": "For random files use for example: .\\results\\",
+  "__comment3": "RES_DIRNAME use the directory name for example: results38 or run_results_new_n_35_0.4",
+  "__comment4": "PLOT_TITLE will appear on all plots, e.g. Results for Pace-38 or Results for n=35 p=0.4",
+  "config": {
+      "LOCAL_RESULTS_PATH": "C:\\Users\\Einan\\Dropbox\\PC\\Documents\\Study\\Thesis\\Result_files\\",
+      "RES_DIRNAME": "run_results_25",
+      "PLOT_TITLE": "Pace-25"
+ }
+}
+
+
